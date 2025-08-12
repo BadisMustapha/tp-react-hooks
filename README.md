@@ -17,7 +17,7 @@ cd tp-react-hooks
 
 ```sh
 git remote remove origin
-git remote add origin https://github.com/saadbr/tp-react-hooks.git
+git remote add origin https://github.com/BadisMustapha/tp-react-hooks.git
 git push -u origin main
 ```
 
